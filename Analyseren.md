@@ -1,9 +1,9 @@
 ## Analyseren
-Ik ben eerst gaan kijken naar de backlog items, ik begreep in het begin niet goed wat er in de backlog items stond. Daarom ben ik op het verkeerde been begonnen.
+Toen we de opdracht hadden gekregen ben ik gaan kijken naar de backlog items, ik begreep niet zo goed wat er nou precies werd bedoelt met wat er in deze backlog items stond en daardoor was ik eerst verkeerd begonnen met de opdracht.
 
-Het analyseren ging erg moeizaam, uit de presentatie die Vervoerregio Amsterdam gaf werd niet goed duidelijk wat er van ons verwacht werd.
+Het analyseren van de opdracht was erg lastig aangezien er uit de presentatie die werd gegeven door Vervoerregio Amsterdam nou niet echt goed duidelijk werd gemaakt wat ze van ons verwachtte. 
 
-Er werd verteld dat zei een tool nodig hadden om de toegankelijkheid te kunnen verbeteren voor mensen met een beperking. Mijn eerste interpretatie was om de bestaande website na te maken met functies erbij te maken zoals, een contrast knop en een inzoom functie te maken om te laten zien hoe je dit kunt gebruiken. Na overleg met mijn squad en medestudenten van andere squad’s kwam ik tot de conclusie dat het niet de bedoeling was om dit idee uit te werken.
+In de presentatie had Vervoerregio Amsterdam het er over dat ze een tool nodig hadden om de toegankelijkheid te kunnen verbeteren voor mensen met een beperking. Hoe ik het eerst interpreteerde was om de bestaande website een soort van over te nemen en daar de functies op toe te passen zodat hun website voldeed aan deze criteria. Na overleg met klasgenoten en docenten kwam ik tot de conclusie dat dit niet de bedoeling en ging ik dus een nieuw plan maken.
 
 ***
 
