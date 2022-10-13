@@ -1,1 +1,5 @@
-a
+> * [- Analyseren](https://github.com/SanHont/the-client-case/wiki/Analyseren)
+> * [- Bouwen](https://github.com/SanHont/the-client-case/wiki/Bouwen)
+> * [- Integreren](https://github.com/SanHont/the-client-case/wiki/Integreren)
+> * [- Ontwerpen](https://github.com/SanHont/the-client-case/wiki/Ontwerpen)
+> * [- Testen](https://github.com/SanHont/the-client-case/wiki/Testen)
