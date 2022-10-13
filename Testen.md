@@ -1,1 +1,4 @@
 ## Testen
+Het testen heb ik gedaan aan het einde van de sprint (3 weken), ik begon met het testen op mijn laptop. Kijken of alles er uit zag zoals ik had gewild en werkte zoals het zou moeten. Op mijn laptop zag alles er goed uit en werkte alles naar behoren. Toen heb ik gekeken hoe mijn website er uit zag op de computer thuis met een wat groter scherm. Dit zag er ook nog wel goed uit, en werkte ook zoals gehoopt.
+
+Verder heb ik ook nog op mobiel er naar gekeken en daar had het nog wel wat extra aandacht nodig om alles er goed uit te laten zien. Dat is nu al grotendeels gelukt en nu werkt het ook naar behoren en ziet het er al beter uit.
