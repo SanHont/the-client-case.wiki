@@ -20,6 +20,8 @@ pre {
 }
 ```
 
+***
+
 ### Media Query
 Om de website responsive te maken, moet je gebruik maken van verschillende media query's. Een media query is eigenlijk een soort moment waarop de layout van de website veranderd. Dus dat je bij verschillende scherm groottes ook kan bepalen waar alle inhoud van de website staat. Zodat je website er op de telefoon en op een laptop beide goed uit kan zien.
 
@@ -40,6 +42,8 @@ In de CSS code ziet dat er zo uit:
 }
 ```
 Wat er hier gebeurd is eigenlijk dat er bij een beeldscherm grootte van 500pixels de navigatie verdwijnt. Ook wordt de content wat breder gemaakt door de padding te verkleinen en er dus minder ruimte wordt vrijgehouden voor niks. Ook worden de foto's die boven aan de website stonden weggelaten.
+
+***
 
 ### Transition 
 Voor mijn "accordion" had ik een functie nodig die er voor zorgt dat zodra er op geklikt wordt, het een nieuw stuk toont met daar in de content.
