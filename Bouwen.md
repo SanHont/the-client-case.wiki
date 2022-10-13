@@ -68,3 +68,50 @@ for (i = 0; i < acc.length; i++) {
 ```
 
 En hier staat de code van de CSS:
+```css
+/* Dit is waar ik alle informatie geef over hoe ik de accordion er uit wil laten zien */
+
+.accordion {
+  background-color: #b9005f;
+  font-size: 1.25rem;
+  color: #fff;
+  cursor: pointer;
+  padding: 1.125rem;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
+/* Dit is waar ik zeg dat ik een andere kleur wil geven aan de accordion als ik er over hover */
+
+.active,
+.accordion:hover {
+  background-color: #f588c0;
+}
+
+/* De panel is eigenlijk de plek waar de content verschijnt als de accordion open schuift */
+
+.panel {
+  padding: 0 1.125rem;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+/* Deze twee delen zijn de symbooltjes die op de accordion staan, het +(plusje) en het -(minnetje) */
+
+.accordion:after {
+  content: '\002B';
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2212";
+}
+```
